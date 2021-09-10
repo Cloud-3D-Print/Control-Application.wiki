@@ -28,5 +28,6 @@ chmod +x install.sh
 ./install.sh
 ```
 ![](https://i.imgur.com/Z606yVj.gif)
-
+***
+## Complete
 That is all, the Cloud 3D Print application is now installed on your Raspberry Pi, wait a few seconds for it to boot up and visit your Pi IP address on your browser to continue the setup.
