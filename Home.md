@@ -12,7 +12,7 @@
 # Setup
 | New Users (Recommended)  | Advanced Users |
 | --------------------- | --------------------- |
-| [<img src="https://i.imgur.com/HtDIIz2.png">](https://github.com/mech-soluitons-ltd/Control-Application-Private/wiki/Installing-From-Scratch) | [<img src="https://i.imgur.com/UFo8t1z.png">](https://github.com/mech-soluitons-ltd/Control-Application-Private/wiki/Existing-Raspberry-Pi)  |
+| [<img src="https://i.imgur.com/HtDIIz2.png">](https://github.com/mech-soluitons-ltd/Control-Application/wiki/Installing-From-Scratch) | [<img src="https://i.imgur.com/UFo8t1z.png">](https://github.com/mech-soluitons-ltd/Control-Application/wiki/Existing-Raspberry-Pi)  |
 | Install from Pi image | For users with a existing Pi setup |
 
 
