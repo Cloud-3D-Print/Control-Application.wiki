@@ -24,9 +24,12 @@ For new users, follow the steps below to setup your Raspberry Pi with the Cloud 
 - Enable SSH and set password to `raspberry`
 - Scroll down and configure wifi, enter in your SSID and Password as well as set it to the according country
 
-![](https://i.imgur.com/gqYl2PT.gif)
+![](https://i.imgur.com/QOG56Uo.gif)
 
 6. Press write and wait for it to finish uploading to the MicroSD card. This may take a while, go grab a coffee or tea.
 
 ![](https://i.imgur.com/Z8zptzm.gif)
 
+7. Once its done, take out the microSD and plug it into your Raspberry Pi and wait a few minutes for it to boot.
+
+8. That's it! Enter your Pi's IP Address in a browser and complete the setup.
