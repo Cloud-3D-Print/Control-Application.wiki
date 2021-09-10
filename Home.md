@@ -1,11 +1,11 @@
 # Getting Started with Cloud 3D Print
 ***
 # Requirements
-- Raspberry Pi 3 B/A+/B+ or Raspberry Pi 4 B
-- Raspberry Pi power supply
-    - Raspberry Pi 3 (5V 2.5A)
-    - Raspberry Pi 4 (5V 3A)
-- MicroSD Card (minimum 8GB)
+- **Raspberry Pi 3 B/A+/B+** or **Raspberry Pi 4 B**
+- **Raspberry Pi power supply**
+    - _Raspberry Pi 3 (5V 2.5A)_
+    - _Raspberry Pi 4 (5V 3A)_
+- **MicroSD Card** (_minimum 8GB_)
 - [Compatible 3D Printer](https://www.cloud3dprint.com/compatible.html)  
 - Computer
 
