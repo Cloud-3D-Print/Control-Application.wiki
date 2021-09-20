@@ -81,6 +81,7 @@ There are a few mobile apps that you can download to help you locate your IP Add
 [WiFiman](https://play.google.com/store/apps/details?id=com.ubnt.usurvey&hl=en_CA&gl=US)
 
 Go to 'Discovery' tab
+- Look for devices named Raspberry Pi
 
 ![](https://i.imgur.com/Ywvl2Kg.jpg)
 
@@ -89,6 +90,7 @@ Go to 'Discovery' tab
 [Net Analyzer](https://apps.apple.com/us/app/network-analyzer/id562315041)
 
 Go to 'LAN' tab
+- Look for devices named Raspberry Pi
 
 ![](https://i.imgur.com/xu20J2N.jpg)
 
