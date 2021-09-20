@@ -4,9 +4,29 @@ Here are a few ways you can locate your IP Address
 
 #### <u>HDMI</u>
 
-If you have a HDMI cable connected to your Raspberry Pi, you can simply login with the default username `pi` and password `raspberry` then type in `ifconfig`, if you are using ethernet look for the IP under `ETH0`, if you are using WiFi look for the IP in `WLAN0`. It usually starts with `192.168.x.xx`
+If you have a HDMI cable connected to your Raspberry Pi, you can simply login with the default username `pi` and password `raspberry` then type in `ifconfig`. 
+
+- If you are using ethernet look for the IP under `ETH0`
+
+- If you are using WiFi look for the IP in `WLAN0`. 
+
+- Multiple entries can show if you are connected to both Wifi and Ethernet, take whichever you prefer.
+
+- It usually starts with `192.168.x.xx`
 
 ![ifconfig](https://i.imgur.com/I4WEcDo.png)
+
+#### <u>Ping</u>
+
+If you only have one Raspberry Pi on the network, you could simply ping the Raspberry Pi with your computer.
+
+The default hostname that you ping will be `raspberrypi.local`, if you flash the Cloud3DPrint image or the Raspbian Image, it will use the default hostname. You can also set the hostname before flashing in the Raspberry Pi Imager by pressing `ctrl+shift+x` to open up advanced config.
+
+1. Open start menu and type `cmd` to open a command prompt
+
+2. Type `ping raspberrypi.local` and look for the IP address like shown below. Keep this for later use.
+
+   ![ping pi](https://i.imgur.com/HQgbjMQ.png)
 
 #### <u>Alternative Methods</u>
 
@@ -49,14 +69,4 @@ Mac Terminal
    We have identified the pi using `192.168.0.100` on the network, we will keep this for later use.
 
 
-
-#### <u>Ping</u>
-
-If you only have one Raspberry Pi on the network, you could simply ping the Raspberry Pi with your computer.
-
-1. Open start menu and type `cmd` to open a command prompt
-
-2. Type `ping raspberrypi.local` and look for the IP address like shown below. Keep this for later use.
-
-   ![ping pi](https://i.imgur.com/HQgbjMQ.png)
 
