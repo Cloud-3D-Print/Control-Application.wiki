@@ -1,6 +1,6 @@
 For users with a existing Raspberry Pi already setup, follow the guide below to use the installation script.
 
-To uninstall any old or previous versions of Cloud 3D Print, run the following command
+To uninstall any old or previous versions of Cloud 3D Print, **SSH** into your PI and run the following command
 ```
 curl https://raw.githubusercontent.com/mech-soluitons-ltd/Control-Application/dev/uninstall.sh -o uninstall.sh && chmod +x uninstall.sh && ./uninstall.sh && rm uninstall.sh
 ```
