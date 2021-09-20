@@ -68,5 +68,27 @@ Mac Terminal
 
    We have identified the pi using `192.168.0.100` on the network, we will keep this for later use.
 
+#### Apps
+There are a few mobile apps that you can download to help you locate your IP Address
+
+#### Android
+
+[WiFiman](https://play.google.com/store/apps/details?id=com.ubnt.usurvey&hl=en_CA&gl=US)
+
+Go to 'Discovery' tab
+
+![](https://i.imgur.com/Ywvl2Kg.jpg)
+
+#### iOS
+
+[Net Analyzer](https://apps.apple.com/us/app/network-analyzer/id562315041)
+
+Go to 'LAN' tab
+
+![](https://i.imgur.com/xu20J2N.jpg)
+
+Other apps that perform similar functions will work as well. Note that iOS has some restrictions as it cannot scan for MAC address, WiFiman will not work on iOS since it will show up as 'Generic' instead of 'Raspberry Pi'
+
+ 
 
 
