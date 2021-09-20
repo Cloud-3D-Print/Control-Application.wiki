@@ -8,7 +8,7 @@ If you have a HDMI cable connected to your Raspberry Pi, you can simply login wi
 
 ![ifconfig](https://i.imgur.com/I4WEcDo.png)
 
-#### <u>Router / Ping / nMap</u>
+#### <u>Alternative Methods</u>
 
 If you can't connect your Pi to a screen with HDMI you will need to have access to your router or a computer to run a few commands to determine your Raspberry Pi IP address.
 
