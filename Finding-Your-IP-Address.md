@@ -28,6 +28,11 @@ The default hostname that you ping will be `raspberrypi.local`, if you flash the
 
    ![ping pi](https://i.imgur.com/HQgbjMQ.png)
 
+If you get a long string with colons (e.g. fd41:ed98:25f7:7596:23d4) then add a `-4` at the end of the command. This will only work on Windows.
+```
+ping raspberrypi.local -4
+```
+
 #### <u>Alternative Methods</u>
 
 If you can't connect your Pi to a screen with HDMI you will need to have access to your router or a computer to run a few commands to determine your Raspberry Pi IP address.
