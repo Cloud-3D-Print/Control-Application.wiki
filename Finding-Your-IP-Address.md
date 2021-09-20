@@ -1,0 +1,62 @@
+# Finding Your IP Address
+
+Here are a few ways you can locate your IP Address
+
+#### <u>HDMI</u>
+
+If you have a HDMI cable connected to your Raspberry Pi, you can simply login with the default username `pi` and password `raspberry` then type in `ifconfig`, if you are using ethernet look for the IP under `ETH0`, if you are using WiFi look for the IP in `WLAN0`. It usually starts with `192.168.x.xx`
+
+![ifconfig](https://i.imgur.com/I4WEcDo.png)
+
+#### <u>Router / Ping / nMap</u>
+
+If you can't connect your Pi to a screen with HDMI you will need to have access to your router or a computer to run a few commands to determine your Raspberry Pi IP address.
+
+You can check out the guide below for various methods to determine your Pi's IP address without connecting to a screen.
+
+[How to Find your IP Address](https://www.raspberrypi.org/documentation/computers/remote-access.html#ip-address)
+
+#### <u>Router</u>
+
+If you have access to your router, you can find your IP by looking at the devices on the router.
+
+1. Open start menu and type `cmd` to open a command prompt
+2. Type `ipconfig` and look for the address in Default Gateway, here it is `192.168.0.1`
+> If you are on mac, open up spotlight with `cmd+space` and type in `Terminal`, then type in `route -n get default`
+
+Windows Command Prompt
+
+![cmd](https://i.imgur.com/gzTVG2a.png)
+
+Mac Terminal
+
+![terminal](https://i.imgur.com/mrtKIvz.png)
+
+3. Go to this address in a browser
+
+![router page](https://i.imgur.com/4O8Myof.png)
+
+4. Login to your router (The default login for most routers is `username: admin`  `password: admin`  but this can vary, check your modem/router box or instruction manuals if needed)
+
+![router login](https://i.imgur.com/XY4OfUF.png)
+
+5. Look for the raspberry pi in the network devices, try to navigate around to find it. If not, consult a user manual for your router.
+
+   ![network tab](https://i.imgur.com/sAw3HJ0.png)
+
+   ![client list](https://i.imgur.com/izYfwRQ.png)
+
+   We have identified the pi using `192.168.0.100` on the network, we will keep this for later use.
+
+
+
+#### <u>Ping</u>
+
+If you only have one Raspberry Pi on the network, you could simply ping the Raspberry Pi with your computer.
+
+1. Open start menu and type `cmd` to open a command prompt
+
+2. Type `ping raspberrypi.local` and look for the IP address like shown below. Keep this for later use.
+
+   ![ping pi](https://i.imgur.com/HQgbjMQ.png)
+
