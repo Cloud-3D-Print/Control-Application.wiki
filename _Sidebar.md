@@ -5,5 +5,4 @@
    - [Flashing the Image](https://github.com/mech-soluitons-ltd/Control-Application/wiki/Installing-From-Scratch#flash-the-raspberry-pi-image)
 - [Advanced Users](https://github.com/mech-soluitons-ltd/Control-Application/wiki/Existing-Raspberry-Pi)
    - [Script Installation Guide](https://github.com/mech-soluitons-ltd/Control-Application/wiki/Existing-Raspberry-Pi#script-installation-guide)
-- Finding your IP Address
-   - [Locating IP](https://github.com/mech-soluitons-ltd/Control-Application/wiki/Finding-Your-IP-Address)
+- [Finding your IP Address](https://github.com/mech-soluitons-ltd/Control-Application/wiki/Finding-Your-IP-Address)
