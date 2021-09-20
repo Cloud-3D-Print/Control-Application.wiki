@@ -2,6 +2,11 @@ _Warning: Installing from scratch will format the MicroSD card and erase all dat
 
 For new users, follow the steps below to setup your Raspberry Pi with the Cloud 3D Print Application using the Raspberry Pi Imager
 
+To uninstall any old or previous versions of Cloud 3D Print, run the following command
+```
+curl https://raw.githubusercontent.com/mech-soluitons-ltd/Control-Application/dev/uninstall.sh -o uninstall.sh && chmod +x uninstall.sh && ./uninstall.sh && rm uninstall.sh && rm install.sh
+```
+
 # Flash the Raspberry Pi Image
 ### 1. Download the Raspberry Pi Image
 
