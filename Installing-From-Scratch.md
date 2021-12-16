@@ -10,7 +10,7 @@ curl https://raw.githubusercontent.com/mech-soluitons-ltd/Control-Application/de
 # Flash the Raspberry Pi Image
 ### 1. Download the Raspberry Pi Image
 
-(Placeholder)
+[<img src="https://www.pngplay.com/wp-content/uploads/1/Download-PNG-Free-Commercial-Use-Image.png" width=30% height=30%>](https://c3p-production.s3.ca-central-1.amazonaws.com/controlPanel/Cloud3DPrint_Control_Panel_App.zip)
 
 ### 2. Download and Install the [Raspberry Pi Imager](https://www.raspberrypi.org/software/)
 
